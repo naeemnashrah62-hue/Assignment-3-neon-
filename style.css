@@ -1,0 +1,54 @@
+body{
+    background-color: rgb(153, 24, 24);
+    margin: 150px;
+}
+header{
+    margin: 20px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: 22px;
+    gap: 80px;
+    text-align: center;
+}
+h1{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+div{
+    background-color: white;
+    width: 1000px;
+    height: 350px;
+}  
+p{
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+}
+.threepics{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+a{
+    max-width: 700;
+    margin: 20px auto;
+    background-color: white;
+    padding: 1.5px;
+    text-decoration: none;
+}
+ul,li{
+   justify-content: center;
+   display: inline-block;
+   text-decoration: none;
+   gap: 80px;
+   background-color: rgb(44, 46, 46);
+
+   
+}
+li{
+    text-decoration: none;
+    margin: 6px;
+    padding: 20px;
+    color: aliceblue;
+}
